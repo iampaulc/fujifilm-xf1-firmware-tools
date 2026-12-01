@@ -1,0 +1,30 @@
+{
+  "model": "XF1",
+  "slug": "xf1",
+  "processor": "Unknown",
+  "file": "FPUPDATE.DAT",
+  "version": "1.01",
+  "kind": 4,
+  "status": "CFW-FULL",
+  "sha256": "776c992ad4ead288d3fe25db8e8bbb59349a74044e75b976a82b9ec5ad653a9b",
+  "streams": [
+    {
+      "file": "stream_00_0xcc25c.bin",
+      "offsetHex": "0xcc25c",
+      "wordBits": 32,
+      "baseHex": "0x5a4400",
+      "entryHex": "0x632620",
+      "gzName": "stream_00_0xcc25c.c.gz",
+      "funcs": 1
+    },
+    {
+      "file": "stream_01_0x1c825c.bin",
+      "offsetHex": "0x1c825c",
+      "wordBits": 32,
+      "baseHex": "0xcfbe00",
+      "entryHex": "0xe63210",
+      "gzName": "stream_01_0x1c825c.c.gz",
+      "funcs": 1
+    }
+  ]
+}
